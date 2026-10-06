@@ -3,7 +3,7 @@
 **Plan:** Week 7, Day 45 (Aditya Gupta)  
 **Prepared:** 2026-10-07  
 **Purpose:** Wiki-ready research on Gemini API authentication, the Python SDK, and rate limits, grounded in Google's current documentation and SentinelAI's existing integration.  
-**Publication:** Prepared locally; not posted to GitHub Wiki.
+**Publication:** Published to the [Team Finatics GitHub Wiki](https://github.com/worthy-aditya/Team-Finatics/wiki/Gemini-API-Research) on 2026-10-07.
 
 ## Executive Summary
 
@@ -96,7 +96,7 @@ For the planned `--llm gemini` work:
 5. Run the focused Gemini tests and full regression after any dependency or default-model change.
 6. Keep API tests minimal and cost-aware. Confirm the project's usage tier and model pricing before any repeated live test; prefer mocks for error-path tests.
 
-No API integration, API call, credential change, dependency upgrade, billing change, or GitHub Wiki publication was performed as part of Day 45 research.
+No API integration or Gemini API call was performed; no credential, dependency, or billing changes were made. The research page was subsequently published to the Team Finatics Wiki.
 
 ## Sources
 
